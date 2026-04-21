@@ -1,0 +1,771 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+p {
+    font-size: 10px;
+    color: white;
+}
+
+.navbar-toggler-icon {
+    color: white;
+}
+
+/*NavBar css start*/
+.navbar {
+    background-color: black;
+    padding: 1rem;
+}
+
+.navbar-brand {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.navbar-brand:hover {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 0px 15px !important;
+}
+
+.web-logo {
+    height: 40px;
+    width: 40px;
+    border-radius: 70px;
+    margin: 20px;
+}
+
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .navbar-brand-media {
+        margin-right: 230px;
+        font-size: 20px;
+    }
+
+}
+
+/*media query for phone end*/
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .navbar-brand-media {
+        margin-right: 447px;
+    }
+
+}
+
+/*media query for tablet end*/
+
+/*NavBar css end*/
+
+/*header-banner css start*/
+.header-banner {
+    background-color:black;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.col-lg-6 {
+    color: white;
+}
+
+.header-banner-text h1 {
+    font-size: 3vw;
+    font-weight: 800;
+    line-height: calc(3vw+10px);
+}
+
+.btn {
+    border-radius: 25px;
+    color: white;
+    background-color: rgba(12, 224, 48, 0.665);
+    cursor: pointer;
+}
+
+.btn:hover {
+    border-radius: 25px;
+    color: white;
+    background-color: rgba(12, 224, 48, 0.665);
+}
+
+.header-banner-image {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px 10px 10px;
+}
+
+
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .header-banner-text h1 {
+        text-align: center;
+    }
+
+    .col-lg-6 .button {
+        text-align: center;
+        text-transform: none;
+    }
+
+    .header-banner-text p {
+        text-align: center;
+    }
+
+    .row-header-banner {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .header-banner button {
+        margin-left: 200px;
+    }
+}
+
+/*media query for phone end*/
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {}
+
+/*media query for tablet end*/
+/*header-banner css end*/
+
+/*features css start*/
+.Features {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.Features-text {
+    justify-content: center;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+
+.Features-text h3 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.Features-text p {
+    color: black;
+}
+
+.features-container {
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+.image {
+    height: 130px;
+    width: 130px;
+    border-radius: 100px;
+    display: flex;
+    flex-direction: row;
+}
+
+.text h2 {
+    padding-top: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+}
+
+.text p {
+    color: white;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .Features-text p {
+        font-size: 16px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .row-features {
+        display: flex;
+        flex-direction: initial;
+        justify-content: center;
+    }
+
+    .image {
+        height: 215px;
+        width: 215px;
+        border-radius: 200px;
+    }
+
+    .text p {
+        font-size: 18px;
+    }
+
+    .text h2 {
+        font-size: 25px;
+    }
+}
+
+/*media query for phone end*/
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .Features-text p {
+        font-size: 15px;
+    }
+
+    .text p {
+        font-size: 12px;
+    }
+
+    .text h2 {
+        font-size: 25px;
+    }
+
+    .image {
+        height: 200px;
+        width: 200px;
+        border-radius: 200px;
+    }
+}
+
+
+/*media query for tablet end*/
+
+/*features css end*/
+
+/*form css sart*/
+.heading-form {
+    text-align: center;
+    justify-content: center;
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.heading-form h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .form-media {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-control {
+        width: 50%;
+        margin-left: 130px;
+    }
+}
+
+/*media query for phone end*/
+/*form css end*/
+
+/*video css start*/
+.video {
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+
+.video h2 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .video-size {
+        width: 100%;
+    }
+}
+
+/*media query for phone end*/
+/*video css end*/
+
+/*cards css start*/
+.cards {
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.cards-container h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    align-items: center;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .cards-container h2 {
+        font-size: 19px;
+        font-weight: 800;
+
+    }
+
+    .cards-container p {
+        font-size: 12px;
+        justify-content: center;
+
+    }
+}
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .cards-container h2 {
+        font-size: 22px;
+        font-weight: 800;
+
+    }
+
+    .cards-container p {
+        font-size: 14px;
+        justify-content: center;
+
+    }
+
+
+}
+
+/*media query for tablet end*/
+
+/*media query for phone end*/
+/*cards css end*/
+
+/*Gallery css start*/
+.Gallery {
+    padding-top: 70px;
+    padding-bottom: 40px;
+}
+
+.carousel-item {
+    border: 10px solid black;
+}
+
+.Gallery h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.logo {
+    border: 5px solid black;
+}
+
+.Gallery-pictures h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.pictures-media {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .Gallery-pictures {
+        width: 50%;
+    }
+
+    .logo {
+        height: 200px;
+        width: 230px;
+    }
+}
+
+/*media query for phone end*/
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .logo {
+        height: 180px;
+        width: 200px;
+    }
+}
+
+/*media query for tablet end*/
+
+/*Gallery css end*/
+
+/*banner css start*/
+.banner {
+    background-color:black;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.banner-image {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.banner-text h1 {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .row-banner {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .banner-text h1 {
+        text-align: center;
+    }
+
+    .banner-text p {
+        text-align: center;
+    }
+}
+
+/*media query for phone end*/
+/*banner css end*/
+
+/*articles css start*/
+.articles-heading h2 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+    padding-bottom: 20px;
+    padding-top: 10px;
+}
+
+.articles-text h3 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.articles-text p {
+    color: black;
+    font-weight: 400;
+}
+
+.articles-logo {
+    height: 200px;
+    width: 230px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.articles {
+    display: flex;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .articles-heading h2 {
+        font-size: 35px;
+    }
+
+    .articles-logo {
+        height: 400px;
+        width: 460px;
+    }
+
+    .articles {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .articles-text {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .articles-text p {
+        font-size: 23px;
+    }
+
+    .articles-images {
+        padding-top: 20px;
+        padding-bottom: 80px;
+    }
+}
+
+/*media query for phone end*/
+
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .articles-heading h2 {
+        font-size: 35px;
+    }
+
+    .articles-logo {
+        height: 250px;
+        width: 310px;
+    }
+
+    .articles-text p {
+        font-size: 14px;
+    }
+
+    .articles-images {
+        padding-top: 20px;
+        padding-bottom: 50px;
+    }
+}
+
+/*media query for tablet end*/
+
+/*articles css end*/
+
+/*2nd form css start*/
+.heading-form2 {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+    justify-content: center;
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+.heading-form2 h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .form-media {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-control {
+        width: 50%;
+        margin-left: 130px;
+    }
+}
+
+/*media query for phone end*/
+
+/*2nd form css end*/
+
+/*google-map css start*/
+.location {
+    padding-top: 40px;
+    padding-bottom: 50px;
+
+}
+
+.location h2 {
+    font-size: 28px;
+    font-weight: 700;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.map-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.map-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.map-media {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .map-media {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/*media query for phone end*/
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .map-media {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/*media query for tablet end*/
+
+/*google-map css end*/
+
+/*footer css start*/
+.footer-heading {
+    padding-bottom: 40px;
+}
+
+.footer-heading h2 {
+    font-size: 27px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.footer {
+    background-color: black;
+    padding-top: 70px;
+    padding-bottom: 40px;
+}
+
+.web-logo {
+    height: 40px;
+    width: 40px;
+    border-radius: 70px;
+    margin: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+
+hr {
+    color: white;
+    border: 2px solid hsl(0, 0%, 100%);
+    margin-top: 80px;
+}
+
+.footer-points h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    margin-top: 20px;
+    margin-left: 25px;
+}
+
+ul {
+    list-style: none;
+}
+
+.footer-points ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-points ul li a:hover {
+    text-decoration: none;
+    color: white;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .p-media p {
+        font-size: 20px;
+    }
+
+    .footer-points ul li a {
+        font-size: 20px;
+    }
+}
+
+/*media query for phone end*/
+
+/*media query for tablet start*/
+@media (max-width:991px) and (min-width:768px) {
+    .p-media p {
+        font-size: 14px;
+    }
+
+    .footer-points ul li a {
+        font-size: 14px;
+    }
+
+    /* .p-media a {
+        margin-right: 19px;
+
+    } */
+}
+
+/*media query for tablet end*/
+/*footer css end*/
+
+/*form3 css start*/
+.heading-form3 {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+.heading-form3 h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.form-media {
+    display: flex;
+    flex-direction: row;
+}
+
+/*media query for phone start*/
+@media (max-width:767px) and (min-width:576px) {
+    .form-media {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-control {
+        width: 50%;
+        margin-left: 130px;
+    }
+}
+
+/*media query for phone end*/
+/*form3 css end*/
